@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Escaneo de Medicamentos"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/design_default_color_primary"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp" />
+
+    <!-- CONTENEDOR DE RESULTADOS DEL ESCANEO -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardResult"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="8dp"
+        android:layout_marginTop="32dp"
+        app:layout_constraintTop_toBottomOf="@id/tvTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="@android:color/white">
+
+            <!-- ETIQUETA DE CÓDIGO DE BARRAS -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="CÓDIGO DE BARRAS"
+                android:textStyle="bold"
+                android:textColor="#888888"
+                android:textSize="12sp" />
+
+            <!-- RESULTADO DEL CÓDIGO -->
+            <TextView
+                android:id="@+id/tvBarcodeResult"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Esperando Escaneo..."
+                android:textSize="18sp"
+                android:textColor="@android:color/black"
+                android:layout_marginBottom="16dp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#DEDEDE"
+                android:layout_marginBottom="16dp" />
+
+            <!-- ETIQUETA DE DETALLES -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="DETALLES DEL MEDICAMENTO"
+                android:textStyle="bold"
+                android:textColor="#888888"
+                android:textSize="12sp" />
+
+            <!-- RESULTADO DE DETALLES -->
+            <TextView
+                android:id="@+id/tvMedicationDetails"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Aquí aparecerán el nombre, dosis y presentación del producto farmacéutico."
+                android:textSize="16sp"
+                android:textColor="#333333" />
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- BOTÓN PRINCIPAL DE ESCANEO -->
+    <Button
+        android:id="@+id/btnScanBarcode"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:text="Escanear Código de Barras"
+        android:textSize="18sp"
+        android:backgroundTint="@color/design_default_color_primary"
+        app:cornerRadius="12dp"
+        android:layout_marginBottom="16dp"
+        app:layout_constraintBottom_toTopOf="@+id/btnContinue"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- BOTÓN SECUNDARIO PARA BÚSQUEDA MANUAL O CONTINUAR -->
+    <Button
+        android:id="@+id/btnContinue"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:text="Buscar Manualmente / Continuar al Pedido"
+        android:textSize="16sp"
+        style="@style/Widget.MaterialComponents.Button.TextButton"
+        android:textColor="@color/design_default_color_primary"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Usamos Theme.MaterialComponents.DayNight.DarkActionBar como base,
+         que es un descendiente moderno de AppCompat. -->
+    <style name="Theme.DeliveryMedicamentos" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <!-- Primary brand color. (Usamos códigos hex para evitar dependencia de colors.xml) -->
+        <item name="colorPrimary">#6200EE</item>
+        <item name="colorPrimaryVariant">#3700B3</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">#03DAC5</item>
+        <item name="colorSecondaryVariant">#018786</item>
+        <item name="colorOnSecondary">#000000</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+        <!-- Customize your theme here. -->
+    </style>
+</resources>
